@@ -132,6 +132,6 @@ I build useful software and enjoy turning ambitious ideas into working products.
 
 <a href="https://sarfarosh.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Portfolio" /></a>
 
-<p>📧 Feel free to reach out - I'm always happy to help!</p>
+<p>📧 Feel free to reach out - I'm always happy to help</p>
 
 </div>
