@@ -11,7 +11,7 @@
 
 ## About Me
 
-- 🔭 Currently building **basic to advanced React JS and Vanilla JS projects**
+- 🔭 Currently building **basic to advanced React JS**
 - 🌱 Expanding my skills toward becoming an industry-ready **Full-Stack Engineer** (Front-End & Back-End)
 - 💬 Ask me about **React, TypeScript, and JavaScript**
 - ⚽ Off-the-clock: You'll find me playing football
