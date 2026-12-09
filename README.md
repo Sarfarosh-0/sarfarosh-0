@@ -3,8 +3,6 @@
 
 <a href="https://git.io/typing-svg">
 
-
-
   <img
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&repeat=true&width=650&height=45&lines=I+build+scalable+products.;I+build+stunning+interfaces.;I+build+powerful+backends.;I+build+amazing+experiences."
     alt="Typing SVG"
