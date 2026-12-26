@@ -1,33 +1,33 @@
-<table width="100%">
-  <tr>
-    <td align="center" style="border: 1px solid #30363d; border-radius: 10px; padding: 10px;">
-        <h1>Sarfarosh Alam</h1>
-        <h3>Full-Stack Developer</h3>
+<table>
+<tr>
+<td align="center">
+
+<h1>Sarfarosh Alam</h1>
+<h3>Full-Stack Developer</h3>
+
 <p>
-  <img src="https://img.shields.io/badge/Open_to_Internships-16A34A?style=flat-square" alt="Open to internships" />
-  <img src="https://img.shields.io/badge/BCA_2027-2563EB?style=flat-square" alt="BCA 2027" />
-  <img src="https://img.shields.io/badge/CGPA_9.82%2F10-F59E0B?style=flat-square" alt="CGPA 9.82/10" />
+<img src="https://img.shields.io/badge/Open_to_Internships-16A34A?style=flat-square" alt="Open to internships" />
+<img src="https://img.shields.io/badge/BCA_2027-2563EB?style=flat-square" alt="BCA 2027" />
+<img src="https://img.shields.io/badge/CGPA_9.82%2F10-F59E0B?style=flat-square" alt="CGPA 9.82 out of 10" />
 </p>
 
 <p>
-  Building web applications from intuitive interfaces to reliable backends.<br />
-  Focused on writing clean code, solving problems, and continuously learning.
+Building web applications from intuitive interfaces to reliable backends.<br />
+Focused on writing clean code, solving problems, and continuously learning.
 </p>
 
-<a href="https://sarfarosh.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/sarfarosh-xxi/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:sarfaroshalam51@gmail.com">
-  <img src="https://img.shields.io/badge/Email-C5221F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+<p>
+<a href="https://sarfarosh.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/sarfarosh-xxi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:sarfaroshalam51@gmail.com"><img src="https://img.shields.io/badge/Email-C5221F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<!-- Spacer: stretches the table to full width -->
+<img src="https://placehold.co/2000x1/transparent/transparent/png" width="2000" height="1" alt="" />
 
 </td>
 </tr>
 </table>
-
 
 <h1>Projects</h1>
 <table width="100%">
@@ -198,20 +198,16 @@
 </table>
 
 <h2>Find Me In-Game</h2>
-
-<table width="100%">
-  <tr>
-    <td style="border: 1px solid #30363d; padding: 10px;"  align="center">
-      <p>
-        <a href="https://www.chess.com/member/sarfarosh_0">
-         <img src="https://img.shields.io/badge/Play_chess_with_me-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white" alt="Play chess with me on Chess.com" />
-        </a>
-        <a href="https://link.clashofclans.com/en?action=OpenPlayerProfile&tag=Q2JYRLR0J">
-        <img src="https://img.shields.io/badge/Visit_my_Clash_of_Clans_village-F2A900?style=for-the-badge" alt="View my Clash of Clans player profile" />
-        </a>
-      </p>
-   </td>
-  </tr>
+<table>
+<tr>
+<td align="center">
+<br />
+<a href="https://www.chess.com/member/sarfarosh_0"><img src="https://img.shields.io/badge/Play_chess_with_me-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white" alt="Play chess with me on Chess.com" /></a>
+<a href="https://link.clashofclans.com/en?action=OpenPlayerProfile&amp;tag=Q2JYRLR0J"><img src="https://img.shields.io/badge/Visit_my_Clash_of_Clans_village-F2A900?style=for-the-badge" alt="View my Clash of Clans player profile" /></a>
+<br />
+<img src="https://placehold.co/2000x1/transparent/transparent/png" width="2000" height="1" alt="" />
+</td>
+</tr>
 </table>
 
 </hr>
